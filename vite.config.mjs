@@ -8,7 +8,7 @@ export default defineConfig({
     ember(),
     // extra plugins here
     babel({
-      babelHelpers: 'runtime',
+      babelHelpers: 'bundled',
       extensions,
     }),
   ],
